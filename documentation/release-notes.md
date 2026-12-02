@@ -2,6 +2,11 @@
 
 Overzicht van wijzigingen per versie van de Valtimo LLM-plugin.
 
+## 7.0.0
+
+Vereist Valtimo 13.57.0 of hoger. De plugin is bijgewerkt naar Spring Boot 4 en Jackson 3 en werkt daardoor niet
+meer met eerdere Valtimo-versies.
+
 ## 6.1.0
 
 Met het nieuwe veld **Model** in de pluginconfiguratie kies je welk taalmodel de acties **Give summary**, **Chat** en *
