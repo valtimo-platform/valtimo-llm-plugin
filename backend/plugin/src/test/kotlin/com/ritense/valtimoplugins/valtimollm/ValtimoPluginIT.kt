@@ -16,7 +16,6 @@
 
 package com.ritense.valtimoplugins.valtimollm
 
-import com.fasterxml.jackson.databind.node.ObjectNode
 import com.ritense.authorization.AuthorizationContext.Companion.runWithoutAuthorization
 import com.ritense.document.domain.impl.request.NewDocumentRequest
 import com.ritense.plugin.domain.PluginConfiguration
@@ -38,6 +37,7 @@ import org.operaton.bpm.engine.RepositoryService
 import org.springframework.beans.factory.annotation.Autowired
 import org.springframework.http.HttpMethod
 import org.springframework.transaction.annotation.Transactional
+import tools.jackson.databind.node.ObjectNode
 import kotlin.test.fail
 
 @Transactional
@@ -148,7 +148,7 @@ class ValtimoPluginIT : BaseIntegrationTest() {
 
         pluginService.createProcessLink(
             PluginProcessLinkCreateDto(
-                processDefinition.id,
+                processDefinition!!.id,
                 "ServiceTask",
                 configuration.id.id,
                 actionDefinitionKey,

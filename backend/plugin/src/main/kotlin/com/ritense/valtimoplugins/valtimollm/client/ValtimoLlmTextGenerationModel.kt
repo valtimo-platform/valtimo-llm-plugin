@@ -16,13 +16,13 @@
 
 package com.ritense.valtimoplugins.valtimollm.client
 
-import com.fasterxml.jackson.databind.ObjectMapper
 import com.ritense.valtimo.contract.annotation.SkipComponentScan
 import com.ritense.valtimoplugins.valtimollm.client.valtimollm.MistralMessage
 import com.ritense.valtimoplugins.valtimollm.client.valtimollm.MistralRequest
 import com.ritense.valtimoplugins.valtimollm.client.valtimollm.MistralResponse
 import com.ritense.valtimoplugins.valtimollm.client.valtimollm.resolveModel
 import org.springframework.stereotype.Component
+import tools.jackson.databind.ObjectMapper
 
 // Stateless: the endpoint comes with every call, so actions of different configurations can run at the same time.
 @Component
