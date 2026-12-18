@@ -16,8 +16,6 @@
 
 package com.ritense.valtimoplugins.valtimollm.plugin
 
-import com.fasterxml.jackson.module.kotlin.convertValue
-import com.fasterxml.jackson.module.kotlin.jacksonObjectMapper
 import com.ritense.document.domain.Document
 import com.ritense.document.domain.impl.JsonSchemaDocumentId
 import com.ritense.document.service.impl.JsonSchemaDocumentService
@@ -34,6 +32,8 @@ import freemarker.template.Configuration
 import freemarker.template.Configuration.VERSION_2_3_32
 import freemarker.template.Template
 import org.operaton.bpm.engine.delegate.DelegateExecution
+import tools.jackson.module.kotlin.convertValue
+import tools.jackson.module.kotlin.jacksonObjectMapper
 import java.io.StringWriter
 import java.net.URI
 import java.util.UUID
